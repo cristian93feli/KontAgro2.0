@@ -12,7 +12,6 @@ import java.util.List;
 @RestController
 @RequestMapping("/registrar-pagos")
 @RequiredArgsConstructor
-@CrossOrigin(origins = "*")
 public class RegistrarPagoTrabajadorController {
 
     private final IRegistrarPagoTrabajadorService registrarPagoTrabajadorService;

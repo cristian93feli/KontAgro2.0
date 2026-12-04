@@ -12,7 +12,6 @@ import java.util.List;
 @RestController
 @RequestMapping("/trabajadores")
 @RequiredArgsConstructor
-@CrossOrigin(origins = "*")
 public class TrabajadorController {
 
     private final ITrabajadorService trabajadorService;
