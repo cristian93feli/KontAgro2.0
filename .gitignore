@@ -31,3 +31,18 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Variables de entorno privadas
+.env
+.env.*
+!.env.example
+
+# Documentos adjuntos locales
+data/
+
+# Configuracion privada de Spring Boot
+application-local.properties
+
+# Configuracion local de IntelliJ
+.idea/
+*.iml
